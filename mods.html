@@ -7,342 +7,337 @@
 <meta name="description" content="Mods and shader packs that actually work in FlameLauncher, and the ones that cannot run by design.">
 <meta property="og:title" content="FlameLauncher — Mods that work">
 <meta property="og:description" content="Which Minecraft mods actually run on Android and iOS through FlameLauncher, and which cannot.">
-<link rel="icon" href="img/logo-32.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://flamelaunchers.github.io/mods.html">
+<meta property="og:image" content="https://flamelaunchers.github.io/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#15100C">
+<link rel="icon" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<link rel="preload" href="fonts/Galmuri9.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Galmuri11-Bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<div id="bar"></div>
-
-<nav><div class="wrap">
-  <a class="brand" href="./"><img src="img/logo-32.png" alt="" width="22" height="22">FlameLauncher</a>
-  <div class="navlinks">
-    <a href="./#how">How</a>
-    <a href="./#render">Renderers</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="./" aria-label="FlameLauncher"><img src="img/flame.png" alt="" width="15" height="29"><span>FlameLauncher</span></a>
+  <nav>
     <a href="mods.html" aria-current="page">Mods</a>
-    <a href="./#scope">Scope</a>
+    <a href="https://github.com/FlameLaunchers/FlameLauncher-Android">Android</a>
+    <a href="https://github.com/FlameLaunchers/FlameLauncher-iOS">iOS</a>
+  </nav>
+</div></header>
+
+<main>
+<section class="sec"><div class="wrap">
+  <h1 class="page">Mods that actually install</h1>
+  <p class="lead">What runs on Android and iOS alike, and what cannot by design. Download counts come from Modrinth's public data.</p>
+  <div class="filters">
+    <button type="button" class="stone" data-cat="all" aria-pressed="true"><img src="img/ui/grid.png" alt="" width="12" height="12">All</button>
+    <button type="button" class="stone" data-cat="core" aria-pressed="false"><img src="img/ui/star.png" alt="" width="12" height="12">Essential</button>
+    <button type="button" class="stone" data-cat="perf" aria-pressed="false"><img src="img/ui/bolt.png" alt="" width="12" height="12">Performance</button>
+    <button type="button" class="stone" data-cat="visual" aria-pressed="false"><img src="img/ui/painting.png" alt="" width="12" height="12">Visual</button>
+    <button type="button" class="stone" data-cat="shader" aria-pressed="false"><img src="img/ui/lava.png" alt="" width="12" height="12">Shaders</button>
+    <button type="button" class="stone" data-cat="util" aria-pressed="false"><img src="img/ui/gear.png" alt="" width="12" height="12">Utility</button>
+    <button type="button" class="stone" data-cat="blocked" aria-pressed="false"><img src="img/ui/cross.png" alt="" width="12" height="12">Blocked</button>
   </div>
-</div></nav>
-
-<section class="sec">
-  <div class="wrap">
-    <span class="kicker rv">Mod catalogue</span>
-    <h2 class="rv">Mods that actually install</h2>
-    <p class="lead rv">Search CurseForge and Modrinth in-app and install directly. The list below separates what runs — on Android and iOS alike — from what cannot, by design. Download counts come from Modrinth's public data.</p>
-
-    <div class="filters rv">
-      <button data-cat="all" aria-pressed="true">All</button>
-      <button data-cat="core"    aria-pressed="false">Essential</button>
-      <button data-cat="perf"    aria-pressed="false">Performance</button>
-      <button data-cat="visual"  aria-pressed="false">Visual</button>
-      <button data-cat="shader"  aria-pressed="false">Shaders</button>
-      <button data-cat="util"    aria-pressed="false">Utility</button>
-      <button data-cat="blocked" aria-pressed="false">Blocked</button>
-    </div>
-
-    <div class="mods">
-      <div class="mod rv" id="fabric-api" data-cat="core all">
-        <img src="img/mods/fabric-api.png" alt="Fabric API" loading="lazy" width="52" height="52">
+  <div class="mods">
+      <div class="mod" id="fabric-api" data-cat="core all">
+        <img src="img/mods/fabric-api.png" alt="Fabric API" loading="lazy" width="64" height="64">
         <div>
           <h3>Fabric API <span class="pill must">Pick</span></h3>
           <p>The API almost every Fabric mod depends on. The launcher installs it automatically when a dependency is detected.</p>
           <div class="meta"><span>fabric</span><span>243.8M DL</span>
-            <span><a href="https://modrinth.com/mod/fabric-api" target="_blank" rel="noopener">Modrinth ↗</a></span></div>
+            <span><a href="https://modrinth.com/mod/fabric-api" target="_blank" rel="noopener">Modrinth</a></span></div>
         </div>
       </div>
-      <div class="mod rv" id="modmenu" data-cat="core all">
-        <img src="img/mods/modmenu.png" alt="Mod Menu" loading="lazy" width="52" height="52">
+      <div class="mod" id="modmenu" data-cat="core all">
+        <img src="img/mods/modmenu.png" alt="Mod Menu" loading="lazy" width="64" height="64">
         <div>
           <h3>Mod Menu <span class="pill must">Pick</span></h3>
           <p>Your way into the installed-mod list and their settings screens. Practically required on a touch device.</p>
           <div class="meta"><span>fabric</span> <span>quilt</span><span>138.2M DL</span>
-            <span><a href="https://modrinth.com/mod/modmenu" target="_blank" rel="noopener">Modrinth ↗</a></span></div>
+            <span><a href="https://modrinth.com/mod/modmenu" target="_blank" rel="noopener">Modrinth</a></span></div>
         </div>
       </div>
-      <div class="mod rv" id="sodium" data-cat="perf all">
-        <img src="img/mods/sodium.webp" alt="Sodium" loading="lazy" width="52" height="52">
+      <div class="mod" id="sodium" data-cat="perf all">
+        <img src="img/mods/sodium.webp" alt="Sodium" loading="lazy" width="64" height="64">
         <div>
           <h3>Sodium <span class="pill must">Pick</span></h3>
           <p>A drop-in rendering engine replacement — the single biggest FPS win on mobile. FlameLauncher ships a Podium compatibility patch whenever it detects Sodium.</p>
           <div class="meta"><span>fabric</span> <span>neoforge</span> <span>quilt</span><span>216.7M DL</span>
-            <span><a href="https://modrinth.com/mod/sodium" target="_blank" rel="noopener">Modrinth ↗</a></span></div>
+            <span><a href="https://modrinth.com/mod/sodium" target="_blank" rel="noopener">Modrinth</a></span></div>
         </div>
       </div>
-      <div class="mod rv" id="sodium-extra" data-cat="perf visual all">
-        <img src="img/mods/sodium-extra.webp" alt="Sodium Extra" loading="lazy" width="52" height="52">
+      <div class="mod" id="sodium-extra" data-cat="perf visual all">
+        <img src="img/mods/sodium-extra.webp" alt="Sodium Extra" loading="lazy" width="64" height="64">
         <div>
           <h3>Sodium Extra <span class="pill good">Works</span></h3>
           <p>Adds granular Sodium toggles for clouds, fog, weather and particles — the most direct FPS dial you have on mobile.</p>
           <div class="meta"><span>fabric</span> <span>neoforge</span> <span>quilt</span><span>92.5M DL</span>
-            <span><a href="https://modrinth.com/mod/sodium-extra" target="_blank" rel="noopener">Modrinth ↗</a></span></div>
+            <span><a href="https://modrinth.com/mod/sodium-extra" target="_blank" rel="noopener">Modrinth</a></span></div>
         </div>
       </div>
-      <div class="mod rv" id="lithium" data-cat="perf all">
-        <img src="img/mods/lithium.webp" alt="Lithium" loading="lazy" width="52" height="52">
+      <div class="mod" id="lithium" data-cat="perf all">
+        <img src="img/mods/lithium.webp" alt="Lithium" loading="lazy" width="64" height="64">
         <div>
           <h3>Lithium <span class="pill good">Works</span></h3>
           <p>Optimises game logic rather than rendering, so it helps even on devices whose bottleneck is not the GPU.</p>
           <div class="meta"><span>fabric</span> <span>neoforge</span> <span>quilt</span><span>122.9M DL</span>
-            <span><a href="https://modrinth.com/mod/lithium" target="_blank" rel="noopener">Modrinth ↗</a></span></div>
+            <span><a href="https://modrinth.com/mod/lithium" target="_blank" rel="noopener">Modrinth</a></span></div>
         </div>
       </div>
-      <div class="mod rv" id="ferrite-core" data-cat="perf all">
-        <img src="img/mods/ferrite-core.webp" alt="FerriteCore" loading="lazy" width="52" height="52">
+      <div class="mod" id="ferrite-core" data-cat="perf all">
+        <img src="img/mods/ferrite-core.webp" alt="FerriteCore" loading="lazy" width="64" height="64">
         <div>
           <h3>FerriteCore <span class="pill must">Pick</span></h3>
           <p>Cuts memory usage — close to mandatory on phones without generous RAM.</p>
           <div class="meta"><span>fabric</span> <span>forge</span> <span>neoforge</span> <span>quilt</span><span>145.1M DL</span>
-            <span><a href="https://modrinth.com/mod/ferrite-core" target="_blank" rel="noopener">Modrinth ↗</a></span></div>
+            <span><a href="https://modrinth.com/mod/ferrite-core" target="_blank" rel="noopener">Modrinth</a></span></div>
         </div>
       </div>
-      <div class="mod rv" id="modernfix" data-cat="perf all">
-        <img src="img/mods/modernfix.webp" alt="ModernFix" loading="lazy" width="52" height="52">
+      <div class="mod" id="modernfix" data-cat="perf all">
+        <img src="img/mods/modernfix.webp" alt="ModernFix" loading="lazy" width="64" height="64">
         <div>
           <h3>ModernFix <span class="pill good">Works</span></h3>
           <p>Shorter load times and lower memory use — the bigger the modpack, the bigger the gain.</p>
           <div class="meta"><span>fabric</span> <span>forge</span> <span>neoforge</span><span>75.1M DL</span>
-            <span><a href="https://modrinth.com/mod/modernfix" target="_blank" rel="noopener">Modrinth ↗</a></span></div>
+            <span><a href="https://modrinth.com/mod/modernfix" target="_blank" rel="noopener">Modrinth</a></span></div>
         </div>
       </div>
-      <div class="mod rv" id="immediatelyfast" data-cat="perf all">
-        <img src="img/mods/immediatelyfast.webp" alt="ImmediatelyFast" loading="lazy" width="52" height="52">
+      <div class="mod" id="immediatelyfast" data-cat="perf all">
+        <img src="img/mods/immediatelyfast.webp" alt="ImmediatelyFast" loading="lazy" width="64" height="64">
         <div>
           <h3>ImmediatelyFast <span class="pill good">Works</span></h3>
           <p>Speeds up immediate-mode rendering, which protects your framerate on UI-, particle- and item-heavy screens.</p>
           <div class="meta"><span>fabric</span> <span>forge</span> <span>neoforge</span> <span>quilt</span><span>118.6M DL</span>
-            <span><a href="https://modrinth.com/mod/immediatelyfast" target="_blank" rel="noopener">Modrinth ↗</a></span></div>
+            <span><a href="https://modrinth.com/mod/immediatelyfast" target="_blank" rel="noopener">Modrinth</a></span></div>
         </div>
       </div>
-      <div class="mod rv" id="entityculling" data-cat="perf all">
-        <img src="img/mods/entityculling.webp" alt="Entity Culling" loading="lazy" width="52" height="52">
+      <div class="mod" id="entityculling" data-cat="perf all">
+        <img src="img/mods/entityculling.webp" alt="Entity Culling" loading="lazy" width="64" height="64">
         <div>
           <h3>Entity Culling <span class="pill good">Works</span></h3>
           <p>Skips rendering entities and block entities you cannot see — a large win in mob-dense worlds.</p>
           <div class="meta"><span>fabric</span> <span>forge</span> <span>neoforge</span> <span>quilt</span><span>159.3M DL</span>
-            <span><a href="https://modrinth.com/mod/entityculling" target="_blank" rel="noopener">Modrinth ↗</a></span></div>
+            <span><a href="https://modrinth.com/mod/entityculling" target="_blank" rel="noopener">Modrinth</a></span></div>
         </div>
       </div>
-      <div class="mod rv" id="krypton" data-cat="perf all">
-        <img src="img/mods/krypton.webp" alt="Krypton" loading="lazy" width="52" height="52">
+      <div class="mod" id="krypton" data-cat="perf all">
+        <img src="img/mods/krypton.webp" alt="Krypton" loading="lazy" width="64" height="64">
         <div>
           <h3>Krypton <span class="pill good">Works</span></h3>
           <p>Optimises the networking stack, reducing multiplayer latency and chunk-loading overhead. Unrelated to the launcher's Krypton renderer.</p>
           <div class="meta"><span>fabric</span><span>40.1M DL</span>
-            <span><a href="https://modrinth.com/mod/krypton" target="_blank" rel="noopener">Modrinth ↗</a></span></div>
+            <span><a href="https://modrinth.com/mod/krypton" target="_blank" rel="noopener">Modrinth</a></span></div>
         </div>
       </div>
-      <div class="mod rv" id="cull-less-leaves" data-cat="perf all">
-        <img src="img/mods/cull-less-leaves.png" alt="Cull Less Leaves" loading="lazy" width="52" height="52">
+      <div class="mod" id="cull-less-leaves" data-cat="perf all">
+        <img src="img/mods/cull-less-leaves.png" alt="Cull Less Leaves" loading="lazy" width="64" height="64">
         <div>
           <h3>Cull Less Leaves <span class="pill good">Works</span></h3>
           <p>Stops rendering the interior faces of leaf blocks — noticeable in forest biomes.</p>
           <div class="meta"><span>fabric</span> <span>quilt</span><span>7.3M DL</span>
-            <span><a href="https://modrinth.com/mod/cull-less-leaves" target="_blank" rel="noopener">Modrinth ↗</a></span></div>
+            <span><a href="https://modrinth.com/mod/cull-less-leaves" target="_blank" rel="noopener">Modrinth</a></span></div>
         </div>
       </div>
-      <div class="mod rv" id="indium" data-cat="perf all">
-        <img src="img/mods/indium.webp" alt="Indium" loading="lazy" width="52" height="52">
+      <div class="mod" id="indium" data-cat="perf all">
+        <img src="img/mods/indium.webp" alt="Indium" loading="lazy" width="64" height="64">
         <div>
           <h3>Indium <span class="pill care">Caution</span></h3>
           <p>A compatibility shim between Sodium and the Fabric Rendering API. Only install it when another mod asks for it.</p>
           <div class="meta"><span>fabric</span> <span>quilt</span><span>43.4M DL</span>
-            <span><a href="https://modrinth.com/mod/indium" target="_blank" rel="noopener">Modrinth ↗</a></span></div>
+            <span><a href="https://modrinth.com/mod/indium" target="_blank" rel="noopener">Modrinth</a></span></div>
         </div>
       </div>
-      <div class="mod rv" id="iris" data-cat="visual all">
-        <img src="img/mods/iris.webp" alt="Iris Shaders" loading="lazy" width="52" height="52">
+      <div class="mod" id="iris" data-cat="visual all">
+        <img src="img/mods/iris.webp" alt="Iris Shaders" loading="lazy" width="64" height="64">
         <div>
           <h3>Iris Shaders <span class="pill good">Works</span></h3>
           <p>The shader loader. Pair it with the Zink or MobileGlues renderer — most shaders will not run on GL4ES.</p>
           <div class="meta"><span>fabric</span> <span>neoforge</span> <span>quilt</span><span>168.8M DL</span>
-            <span><a href="https://modrinth.com/mod/iris" target="_blank" rel="noopener">Modrinth ↗</a></span></div>
+            <span><a href="https://modrinth.com/mod/iris" target="_blank" rel="noopener">Modrinth</a></span></div>
         </div>
       </div>
-      <div class="mod rv" id="continuity" data-cat="visual all">
-        <img src="img/mods/continuity.png" alt="Continuity" loading="lazy" width="52" height="52">
+      <div class="mod" id="continuity" data-cat="visual all">
+        <img src="img/mods/continuity.png" alt="Continuity" loading="lazy" width="64" height="64">
         <div>
           <h3>Continuity <span class="pill good">Works</span></h3>
           <p>Connected textures. If your resource pack supports it, glass and bookshelf seams disappear.</p>
           <div class="meta"><span>fabric</span> <span>forge</span> <span>neoforge</span> <span>quilt</span><span>70.3M DL</span>
-            <span><a href="https://modrinth.com/mod/continuity" target="_blank" rel="noopener">Modrinth ↗</a></span></div>
+            <span><a href="https://modrinth.com/mod/continuity" target="_blank" rel="noopener">Modrinth</a></span></div>
         </div>
       </div>
-      <div class="mod rv" id="distanthorizons" data-cat="visual all">
-        <img src="img/mods/distanthorizons.webp" alt="Distant Horizons" loading="lazy" width="52" height="52">
+      <div class="mod" id="distanthorizons" data-cat="visual all">
+        <img src="img/mods/distanthorizons.webp" alt="Distant Horizons" loading="lazy" width="64" height="64">
         <div>
           <h3>Distant Horizons <span class="pill care">Caution</span></h3>
           <p>Massively extends render distance, but LOD generation is heavy — not recommended on mid- or low-end devices.</p>
           <div class="meta"><span>fabric</span> <span>forge</span> <span>neoforge</span><span>33.0M DL</span>
-            <span><a href="https://modrinth.com/mod/distanthorizons" target="_blank" rel="noopener">Modrinth ↗</a></span></div>
+            <span><a href="https://modrinth.com/mod/distanthorizons" target="_blank" rel="noopener">Modrinth</a></span></div>
         </div>
       </div>
-      <div class="mod rv" id="complementary-reimagined" data-cat="shader all">
-        <img src="img/mods/complementary-reimagined.webp" alt="Complementary Shaders - Reimagined" loading="lazy" width="52" height="52">
+      <div class="mod" id="complementary-reimagined" data-cat="shader all">
+        <img src="img/mods/complementary-reimagined.webp" alt="Complementary Shaders - Reimagined" loading="lazy" width="64" height="64">
         <div>
           <h3>Complementary Shaders - Reimagined <span class="pill good">Works</span></h3>
           <p>The most widely used shader pack. Drop the profile to a lower preset and it runs on mobile.</p>
           <div class="meta"><span>iris</span> <span>optifine</span><span>63.7M DL</span>
-            <span><a href="https://modrinth.com/shader/complementary-reimagined" target="_blank" rel="noopener">Modrinth ↗</a></span></div>
+            <span><a href="https://modrinth.com/shader/complementary-reimagined" target="_blank" rel="noopener">Modrinth</a></span></div>
         </div>
       </div>
-      <div class="mod rv" id="bsl-shaders" data-cat="shader all">
-        <img src="img/mods/bsl-shaders.webp" alt="BSL Shaders" loading="lazy" width="52" height="52">
+      <div class="mod" id="bsl-shaders" data-cat="shader all">
+        <img src="img/mods/bsl-shaders.webp" alt="BSL Shaders" loading="lazy" width="64" height="64">
         <div>
           <h3>BSL Shaders <span class="pill good">Works</span></h3>
           <p>Light and forgiving — a good first shader pack to try on a phone.</p>
           <div class="meta"><span>iris</span> <span>optifine</span><span>28.0M DL</span>
-            <span><a href="https://modrinth.com/shader/bsl-shaders" target="_blank" rel="noopener">Modrinth ↗</a></span></div>
+            <span><a href="https://modrinth.com/shader/bsl-shaders" target="_blank" rel="noopener">Modrinth</a></span></div>
         </div>
       </div>
-      <div class="mod rv" id="solas-shader" data-cat="shader all">
-        <img src="img/mods/solas-shader.webp" alt="Solas Shader" loading="lazy" width="52" height="52">
+      <div class="mod" id="solas-shader" data-cat="shader all">
+        <img src="img/mods/solas-shader.webp" alt="Solas Shader" loading="lazy" width="64" height="64">
         <div>
           <h3>Solas Shader <span class="pill good">Works</span></h3>
           <p>Built for weaker hardware — mood without giving up your framerate.</p>
           <div class="meta"><span>iris</span> <span>optifine</span><span>16.2M DL</span>
-            <span><a href="https://modrinth.com/shader/solas-shader" target="_blank" rel="noopener">Modrinth ↗</a></span></div>
+            <span><a href="https://modrinth.com/shader/solas-shader" target="_blank" rel="noopener">Modrinth</a></span></div>
         </div>
       </div>
-      <div class="mod rv" id="emi" data-cat="util all">
-        <img src="img/mods/emi.webp" alt="EMI" loading="lazy" width="52" height="52">
+      <div class="mod" id="emi" data-cat="util all">
+        <img src="img/mods/emi.webp" alt="EMI" loading="lazy" width="64" height="64">
         <div>
           <h3>EMI <span class="pill good">Works</span></h3>
           <p>The lightest recipe viewer of the three, and the friendliest to touch input.</p>
           <div class="meta"><span>fabric</span> <span>forge</span> <span>neoforge</span> <span>quilt</span><span>27.4M DL</span>
-            <span><a href="https://modrinth.com/mod/emi" target="_blank" rel="noopener">Modrinth ↗</a></span></div>
+            <span><a href="https://modrinth.com/mod/emi" target="_blank" rel="noopener">Modrinth</a></span></div>
         </div>
       </div>
-      <div class="mod rv" id="jei" data-cat="util all">
-        <img src="img/mods/jei.webp" alt="Just Enough Items (JEI)" loading="lazy" width="52" height="52">
+      <div class="mod" id="jei" data-cat="util all">
+        <img src="img/mods/jei.webp" alt="Just Enough Items (JEI)" loading="lazy" width="64" height="64">
         <div>
           <h3>Just Enough Items (JEI) <span class="pill good">Works</span></h3>
           <p>Item and recipe lookup — the standard choice on Forge and NeoForge.</p>
           <div class="meta"><span>fabric</span> <span>forge</span> <span>neoforge</span><span>73.4M DL</span>
-            <span><a href="https://modrinth.com/mod/jei" target="_blank" rel="noopener">Modrinth ↗</a></span></div>
+            <span><a href="https://modrinth.com/mod/jei" target="_blank" rel="noopener">Modrinth</a></span></div>
         </div>
       </div>
-      <div class="mod rv" id="rei" data-cat="util all">
-        <img src="img/mods/rei.webp" alt="Roughly Enough Items (REI)" loading="lazy" width="52" height="52">
+      <div class="mod" id="rei" data-cat="util all">
+        <img src="img/mods/rei.webp" alt="Roughly Enough Items (REI)" loading="lazy" width="64" height="64">
         <div>
           <h3>Roughly Enough Items (REI) <span class="pill good">Works</span></h3>
           <p>The JEI alternative common in Fabric packs. Do not install it alongside JEI.</p>
           <div class="meta"><span>fabric</span> <span>forge</span> <span>neoforge</span><span>25.2M DL</span>
-            <span><a href="https://modrinth.com/mod/rei" target="_blank" rel="noopener">Modrinth ↗</a></span></div>
+            <span><a href="https://modrinth.com/mod/rei" target="_blank" rel="noopener">Modrinth</a></span></div>
         </div>
       </div>
-      <div class="mod rv" id="appleskin" data-cat="util all">
-        <img src="img/mods/appleskin.png" alt="AppleSkin" loading="lazy" width="52" height="52">
+      <div class="mod" id="appleskin" data-cat="util all">
+        <img src="img/mods/appleskin.png" alt="AppleSkin" loading="lazy" width="64" height="64">
         <div>
           <h3>AppleSkin <span class="pill good">Works</span></h3>
           <p>Hunger and saturation HUD — useful when your screen is small and information is scarce.</p>
           <div class="meta"><span>fabric</span> <span>forge</span> <span>neoforge</span> <span>quilt</span><span>85.8M DL</span>
-            <span><a href="https://modrinth.com/mod/appleskin" target="_blank" rel="noopener">Modrinth ↗</a></span></div>
+            <span><a href="https://modrinth.com/mod/appleskin" target="_blank" rel="noopener">Modrinth</a></span></div>
         </div>
       </div>
-      <div class="mod rv" id="xaeros-minimap" data-cat="util all">
-        <img src="img/mods/xaeros-minimap.webp" alt="Xaero&#x27;s Minimap" loading="lazy" width="52" height="52">
+      <div class="mod" id="xaeros-minimap" data-cat="util all">
+        <img src="img/mods/xaeros-minimap.webp" alt="Xaero&#x27;s Minimap" loading="lazy" width="64" height="64">
         <div>
           <h3>Xaero&#x27;s Minimap <span class="pill good">Works</span></h3>
           <p>Minimap and waypoints — especially welcome when navigating by touch.</p>
           <div class="meta"><span>fabric</span> <span>forge</span> <span>neoforge</span> <span>quilt</span><span>105.9M DL</span>
-            <span><a href="https://modrinth.com/mod/xaeros-minimap" target="_blank" rel="noopener">Modrinth ↗</a></span></div>
+            <span><a href="https://modrinth.com/mod/xaeros-minimap" target="_blank" rel="noopener">Modrinth</a></span></div>
         </div>
       </div>
-      <div class="mod rv" id="journeymap" data-cat="util all">
-        <img src="img/mods/journeymap.webp" alt="JourneyMap" loading="lazy" width="52" height="52">
+      <div class="mod" id="journeymap" data-cat="util all">
+        <img src="img/mods/journeymap.webp" alt="JourneyMap" loading="lazy" width="64" height="64">
         <div>
           <h3>JourneyMap <span class="pill good">Works</span></h3>
           <p>Full-screen mapping and waypoints. Heavier than Xaero's, but does more.</p>
           <div class="meta"><span>fabric</span> <span>forge</span> <span>neoforge</span> <span>quilt</span><span>13.9M DL</span>
-            <span><a href="https://modrinth.com/mod/journeymap" target="_blank" rel="noopener">Modrinth ↗</a></span></div>
+            <span><a href="https://modrinth.com/mod/journeymap" target="_blank" rel="noopener">Modrinth</a></span></div>
         </div>
       </div>
-      <div class="mod rv" id="simple-voice-chat" data-cat="util all">
-        <img src="img/mods/simple-voice-chat.png" alt="Simple Voice Chat" loading="lazy" width="52" height="52">
+      <div class="mod" id="simple-voice-chat" data-cat="util all">
+        <img src="img/mods/simple-voice-chat.png" alt="Simple Voice Chat" loading="lazy" width="64" height="64">
         <div>
           <h3>Simple Voice Chat <span class="pill must">Pick</span></h3>
           <p>Works all the way to real microphone input thanks to the launcher's Java-audio-to-AAudio bridge. The server needs the same mod.</p>
           <div class="meta"><span>fabric</span> <span>forge</span> <span>neoforge</span> <span>quilt</span><span>65.7M DL</span>
-            <span><a href="https://modrinth.com/mod/simple-voice-chat" target="_blank" rel="noopener">Modrinth ↗</a></span></div>
+            <span><a href="https://modrinth.com/mod/simple-voice-chat" target="_blank" rel="noopener">Modrinth</a></span></div>
         </div>
       </div>
-      <div class="mod rv" id="no-chat-reports" data-cat="util all">
-        <img src="img/mods/no-chat-reports.png" alt="No Chat Reports" loading="lazy" width="52" height="52">
+      <div class="mod" id="no-chat-reports" data-cat="util all">
+        <img src="img/mods/no-chat-reports.png" alt="No Chat Reports" loading="lazy" width="64" height="64">
         <div>
           <h3>No Chat Reports <span class="pill good">Works</span></h3>
           <p>Disables chat signing and reporting. The server has to allow it.</p>
           <div class="meta"><span>fabric</span> <span>forge</span> <span>neoforge</span> <span>quilt</span><span>55.4M DL</span>
-            <span><a href="https://modrinth.com/mod/no-chat-reports" target="_blank" rel="noopener">Modrinth ↗</a></span></div>
+            <span><a href="https://modrinth.com/mod/no-chat-reports" target="_blank" rel="noopener">Modrinth</a></span></div>
         </div>
       </div>
-      <div class="mod rv blocked" id="axiom" data-cat="blocked all">
-        <img src="img/mods/axiom.png" alt="Axiom" loading="lazy" width="52" height="52">
+      <div class="mod blocked" id="axiom" data-cat="blocked all">
+        <img src="img/mods/axiom.png" alt="Axiom" loading="lazy" width="64" height="64">
         <div>
           <h3>Axiom <span class="pill bad">Blocked</span></h3>
           <p>Bundles desktop-only natives. The launcher detects this before launch and disables it automatically.</p>
           <div class="meta"><span>fabric</span><span>12.3M DL</span>
-            <span><a href="https://modrinth.com/mod/axiom" target="_blank" rel="noopener">Modrinth ↗</a></span></div>
+            <span><a href="https://modrinth.com/mod/axiom" target="_blank" rel="noopener">Modrinth</a></span></div>
         </div>
       </div>
-      <div class="mod rv blocked" id="flashback" data-cat="blocked all">
-        <img src="img/mods/flashback.webp" alt="Flashback" loading="lazy" width="52" height="52">
+      <div class="mod blocked" id="flashback" data-cat="blocked all">
+        <img src="img/mods/flashback.webp" alt="Flashback" loading="lazy" width="64" height="64">
         <div>
           <h3>Flashback <span class="pill bad">Blocked</span></h3>
           <p>Depends on a native video encoder that cannot run on mobile by design.</p>
           <div class="meta"><span>fabric</span><span>10.5M DL</span>
-            <span><a href="https://modrinth.com/mod/flashback" target="_blank" rel="noopener">Modrinth ↗</a></span></div>
+            <span><a href="https://modrinth.com/mod/flashback" target="_blank" rel="noopener">Modrinth</a></span></div>
         </div>
       </div>
-      <div class="mod rv blocked" id="controlify" data-cat="blocked all">
-        <img src="img/mods/controlify.webp" alt="Controlify (Controller support)" loading="lazy" width="52" height="52">
+      <div class="mod blocked" id="controlify" data-cat="blocked all">
+        <img src="img/mods/controlify.webp" alt="Controlify (Controller support)" loading="lazy" width="64" height="64">
         <div>
           <h3>Controlify (Controller support) <span class="pill care">Caution</span></h3>
           <p>The launcher already translates gamepads into keyboard and mouse. It is redundant here, and builds carrying desktop controller natives get auto-disabled.</p>
           <div class="meta"><span>fabric</span> <span>neoforge</span><span>22.2M DL</span>
-            <span><a href="https://modrinth.com/mod/controlify" target="_blank" rel="noopener">Modrinth ↗</a></span></div>
+            <span><a href="https://modrinth.com/mod/controlify" target="_blank" rel="noopener">Modrinth</a></span></div>
         </div>
       </div>
-      <div class="mod rv blocked" id="replaymod" data-cat="blocked all">
-        <img src="img/mods/replaymod.png" alt="ReplayMod" loading="lazy" width="52" height="52">
+      <div class="mod blocked" id="replaymod" data-cat="blocked all">
+        <img src="img/mods/replaymod.png" alt="ReplayMod" loading="lazy" width="64" height="64">
         <div>
           <h3>ReplayMod <span class="pill care">Caution</span></h3>
           <p>Recording and rendering are extremely heavy — even when it loads, it is not practical on a phone.</p>
           <div class="meta"><span>fabric</span> <span>forge</span><span>18.1M DL</span>
-            <span><a href="https://modrinth.com/mod/replaymod" target="_blank" rel="noopener">Modrinth ↗</a></span></div>
+            <span><a href="https://modrinth.com/mod/replaymod" target="_blank" rel="noopener">Modrinth</a></span></div>
         </div>
-      </div>    </div>
-
-    <div class="warn rv" style="margin-top:28px">Before launch the launcher reads the ELF header of every .so inside a jar to spot desktop-only natives. Offending mods are renamed to .jar.pingdisabled rather than deleted, so modpack integrity is preserved.</div>
+      </div>
   </div>
-</section>
+  <p class="note slot">Before launch the launcher reads the ELF header of every .so inside a jar to spot desktop-only natives. Offending mods are renamed to .jar.pingdisabled rather than deleted, so modpack integrity is preserved.</p>
+</div></section>
 
-<section class="sec">
-  <div class="wrap">
-    <span class="kicker rv">How to install</span>
-    <h2 class="rv">Four steps</h2>
-    <ol class="flow" style="margin-top:26px">
-      <li class="rv left">Pick Fabric or NeoForge as the loader when creating the instance — most of the list above assumes Fabric.</li>
-      <li class="rv left">Search for the mod in the instance's content tab. Dependencies such as Fabric API are pulled in automatically.</li>
-      <li class="rv left">For shaders, switch the renderer to Zink or MobileGlues and install Iris together with a shader pack.</li>
-      <li class="rv left">If it crashes, the crash recovery centre points at the suspected mod — toggle it off and relaunch.</li>
-    </ol>
-  </div>
-</section>
+<section class="sec"><div class="wrap">
+  <h2>How to install a mod</h2>
+  <ol class="flow">
+    <li class="slot">Pick Fabric or NeoForge as the loader when creating the instance — most of the list above assumes Fabric.</li>
+    <li class="slot">Search for the mod in the instance's content tab. Dependencies such as Fabric API are pulled in automatically.</li>
+    <li class="slot">For shaders, switch the renderer to Zink or MobileGlues and install Iris together with a shader pack.</li>
+    <li class="slot">If it crashes, the crash recovery centre points at the suspected mod — toggle it off and relaunch.</li>
+  </ol>
+</div></section>
 
-<section class="sec" style="text-align:center">
-  <div class="wrap">
-    <h2 class="rv">Start with the launcher</h2>
-    <p class="lead rv" style="margin:14px auto 28px">Runs on Android 8.0+ and iOS 17.0+, arm64 devices.</p>
-    <div class="cta rv">
-      <a class="btn primary" href="https://github.com/FlameLaunchers/FlameLauncher-Android/releases">Download the APK</a>
-      <a class="btn ghost" href="./">← Back to the overview</a>
-    </div>
-  </div>
-</section>
+<section class="sec"><div class="wrap">
+  <h2>Start with the launcher</h2>
+  <p class="lead" style="margin-bottom:26px">Runs on Android 8.0+ and iOS 17.0+, arm64 devices.</p>
+  <a class="stone grass go" href="./#get">Get FlameLauncher</a>
+</div></section>
+</main>
 
 <footer><div class="wrap">
+  <nav><a href="./">Home</a><a href="https://github.com/FlameLaunchers/FlameLauncher-Android">Android source</a><a href="https://github.com/FlameLaunchers/FlameLauncher-iOS">iOS source</a></nav>
   <div>Mod names, icons and download counts belong to their authors and Modrinth. This page exists to document compatibility.</div>
-  <div><a href="https://github.com/FlameLaunchers/FlameLauncher-Android">Android</a> · <a href="https://github.com/FlameLaunchers/FlameLauncher-iOS">iOS</a> · <a href="./">Home</a></div>
+  <div>Minecraft is a trademark of Mojang AB. This project is not affiliated with Mojang AB or Microsoft.</div>
 </div></footer>
 
 <script src="app.js"></script>

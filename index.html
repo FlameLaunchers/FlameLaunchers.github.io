@@ -8,103 +8,105 @@
 <meta property="og:title" content="FlameLauncher">
 <meta property="og:description" content="Minecraft: Java Edition on Android and iOS — a real OpenJDK booted inside the app process.">
 <meta property="og:type" content="website">
-<link rel="icon" href="img/logo-32.png">
+<meta property="og:url" content="https://flamelaunchers.github.io/">
+<meta property="og:image" content="https://flamelaunchers.github.io/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#15100C">
+<link rel="icon" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<link rel="preload" href="fonts/Galmuri9.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Galmuri11-Bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<div id="bar"></div>
-
-<nav><div class="wrap">
-  <a class="brand" href="./"><img src="img/logo-32.png" alt="" width="22" height="22">FlameLauncher</a>
-  <div class="navlinks">
+<header class="top"><div class="wrap">
+  <a class="brand" href="./" aria-label="FlameLauncher"><img src="img/flame.png" alt="" width="15" height="29"><span>FlameLauncher</span></a>
+  <nav>
     <a href="mods.html">Mods</a>
-  </div>
-</div></nav>
+    <a href="https://github.com/FlameLaunchers/FlameLauncher-Android">Android</a>
+    <a href="https://github.com/FlameLaunchers/FlameLauncher-iOS">iOS</a>
+  </nav>
+</div></header>
 
-<div class="dots"></div>
-
-<!-- 1 ─ hero -->
-<section class="slide hero" id="top">
-  <div class="wrap">
-    <img class="logo rv" src="img/logo.png" alt="FlameLauncher" width="64" height="64">
-    <h1 class="rv">FlameLauncher</h1>
-    <p class="tag rv">An Android and iOS launcher for Minecraft: Java Edition. Not an emulator — it boots a real OpenJDK inside the app process.</p>
-    <div class="badges rv">
-      <span class="badge">Android 8.0+</span>
-      <span class="badge">iOS 17.0+</span>
-      <span class="badge">arm64</span>
-      <span class="badge">Fabric · Forge · NeoForge · Quilt</span>
-      <span class="badge">Up to MC 26.3</span>
-    </div>
-    <div class="cta rv">
-      <a class="btn primary" href="https://github.com/FlameLaunchers/FlameLauncher-Android/releases/latest/download/FlameLauncher.apk">Android — APK</a>
-      <a class="btn primary" href="https://github.com/FlameLaunchers/FlameLauncher-iOS/releases/latest/download/FlameLauncher.ipa">iOS — IPA</a>
-      <a class="btn ghost" href="mods.html">See which mods work</a>
+<main>
+<section class="hero"><div class="wrap">
+  <div class="torch"><img src="img/flame.png" alt="" width="15" height="29"></div>
+  <div>
+    <h1>FlameLauncher</h1>
+    <p class="lead">Minecraft: Java Edition on Android and iOS. Not an emulator — it boots a real OpenJDK inside the app process.</p>
+    <div class="menu">
+      <a class="stone grass" href="https://github.com/FlameLaunchers/FlameLauncher-Android/releases/latest/download/FlameLauncher.apk"><img src="img/ui/download.png" alt="" width="12" height="12"><span><b>Get it for Android</b><small>APK · Android 8.0+</small></span></a>
+      <a class="stone grass" href="https://github.com/FlameLaunchers/FlameLauncher-iOS/releases/latest/download/FlameLauncher.ipa"><img src="img/ui/download.png" alt="" width="12" height="12"><span><b>Get it for iOS</b><small>IPA · iOS 17.0+</small></span></a>
+      <a class="stone" href="mods.html"><img src="img/ui/chest.png" alt="" width="12" height="12"><span><b>Which mods work?</b><small>Fabric · Forge · NeoForge · Quilt</small></span></a>
     </div>
   </div>
-</section>
+  <figure class="shot slot"><img src="img/launcher.webp" alt="The launcher's main screen: a menu on the left, installed Minecraft versions on the right." width="2322" height="1206"></figure>
+</div></section>
 
-<!-- 5 ─ mods teaser -->
-<section class="slide" id="mods">
-  <div class="wrap">
-    <span class="kicker rv">Mods</span>
-    <h2 class="rv">Mods that actually run</h2>
-    <p class="lead rv">Search CurseForge and Modrinth in-app and install straight away. Mods carrying desktop-only natives are filtered out before they can break anything.</p>
-
-    <div class="marquee rv"><div class="track" id="mq1"></div></div>
-    <div class="marquee rev rv"><div class="track" id="mq2"></div></div>
-
-    <div class="cta" style="justify-content:flex-start">
-      <a class="btn primary rv" href="mods.html">Browse the full list →</a>
+<section class="sec" id="mods"><div class="wrap">
+  <h2>Mods that actually run</h2>
+  <p class="lead">Search CurseForge and Modrinth in the app and install straight away. Mods that carry desktop-only natives are filtered out before they can break anything.</p>
+  <div class="chest panel">
+    <p>Mods</p>
+    <div class="cells">
+        <a class="slot" href="mods.html#sodium" aria-label="Sodium"><img src="img/mods/sodium.webp" alt="" loading="lazy" width="64" height="64"></a>
+        <a class="slot" href="mods.html#iris" aria-label="Iris Shaders"><img src="img/mods/iris.webp" alt="" loading="lazy" width="64" height="64"></a>
+        <a class="slot" href="mods.html#lithium" aria-label="Lithium"><img src="img/mods/lithium.webp" alt="" loading="lazy" width="64" height="64"></a>
+        <a class="slot" href="mods.html#fabric-api" aria-label="Fabric API"><img src="img/mods/fabric-api.png" alt="" loading="lazy" width="64" height="64"></a>
+        <a class="slot" href="mods.html#ferrite-core" aria-label="FerriteCore"><img src="img/mods/ferrite-core.webp" alt="" loading="lazy" width="64" height="64"></a>
+        <a class="slot" href="mods.html#modernfix" aria-label="ModernFix"><img src="img/mods/modernfix.webp" alt="" loading="lazy" width="64" height="64"></a>
+        <a class="slot" href="mods.html#krypton" aria-label="Krypton"><img src="img/mods/krypton.webp" alt="" loading="lazy" width="64" height="64"></a>
+        <a class="slot" href="mods.html#entityculling" aria-label="Entity Culling"><img src="img/mods/entityculling.webp" alt="" loading="lazy" width="64" height="64"></a>
+        <a class="slot" href="mods.html#immediatelyfast" aria-label="ImmediatelyFast"><img src="img/mods/immediatelyfast.webp" alt="" loading="lazy" width="64" height="64"></a>
+        <a class="slot" href="mods.html#sodium-extra" aria-label="Sodium Extra"><img src="img/mods/sodium-extra.webp" alt="" loading="lazy" width="64" height="64"></a>
+        <a class="slot" href="mods.html#modmenu" aria-label="Mod Menu"><img src="img/mods/modmenu.png" alt="" loading="lazy" width="64" height="64"></a>
+        <a class="slot" href="mods.html#indium" aria-label="Indium"><img src="img/mods/indium.webp" alt="" loading="lazy" width="64" height="64"></a>
+        <a class="slot" href="mods.html#jei" aria-label="JEI"><img src="img/mods/jei.webp" alt="" loading="lazy" width="64" height="64"></a>
+        <a class="slot" href="mods.html#rei" aria-label="REI"><img src="img/mods/rei.webp" alt="" loading="lazy" width="64" height="64"></a>
+        <a class="slot" href="mods.html#emi" aria-label="EMI"><img src="img/mods/emi.webp" alt="" loading="lazy" width="64" height="64"></a>
+        <a class="slot" href="mods.html#appleskin" aria-label="AppleSkin"><img src="img/mods/appleskin.png" alt="" loading="lazy" width="64" height="64"></a>
+        <a class="slot" href="mods.html#xaeros-minimap" aria-label="Xaero's Minimap"><img src="img/mods/xaeros-minimap.webp" alt="" loading="lazy" width="64" height="64"></a>
+        <a class="slot" href="mods.html#journeymap" aria-label="JourneyMap"><img src="img/mods/journeymap.webp" alt="" loading="lazy" width="64" height="64"></a>
+        <a class="slot" href="mods.html#simple-voice-chat" aria-label="Simple Voice Chat"><img src="img/mods/simple-voice-chat.png" alt="" loading="lazy" width="64" height="64"></a>
+        <a class="slot" href="mods.html#continuity" aria-label="Continuity"><img src="img/mods/continuity.png" alt="" loading="lazy" width="64" height="64"></a>
+        <a class="slot" href="mods.html#no-chat-reports" aria-label="No Chat Reports"><img src="img/mods/no-chat-reports.png" alt="" loading="lazy" width="64" height="64"></a>
+        <a class="slot" href="mods.html#cull-less-leaves" aria-label="Cull Less Leaves"><img src="img/mods/cull-less-leaves.png" alt="" loading="lazy" width="64" height="64"></a>
+        <a class="slot" href="mods.html#complementary-reimagined" aria-label="Complementary Reimagined"><img src="img/mods/complementary-reimagined.webp" alt="" loading="lazy" width="64" height="64"></a>
+        <a class="slot" href="mods.html#bsl-shaders" aria-label="BSL Shaders"><img src="img/mods/bsl-shaders.webp" alt="" loading="lazy" width="64" height="64"></a>
+        <a class="slot" href="mods.html#solas-shader" aria-label="Solas Shader"><img src="img/mods/solas-shader.webp" alt="" loading="lazy" width="64" height="64"></a>
+        <a class="slot" href="mods.html#distanthorizons" aria-label="Distant Horizons"><img src="img/mods/distanthorizons.webp" alt="" loading="lazy" width="64" height="64"></a>
+        <a class="stone all" href="mods.html" aria-label="Browse the full list"><img src="img/ui/chest.png" alt="" width="12" height="12"></a>
     </div>
   </div>
-</section>
+</div></section>
 
-<!-- 9 ─ cta -->
-<section class="slide" id="get" style="text-align:center">
-  <div class="wrap">
-    <img class="logo rv" src="img/logo.png" alt="FlameLauncher" width="64" height="64">
-    <h2 class="rv" style="margin-top:18px">Get it now</h2>
-    <p class="lead rv" style="margin:14px auto 30px">Runs on Android 8.0+ and iOS 17.0+, arm64 devices.</p>
-    <div class="cta rv">
-      <a class="btn primary" href="https://github.com/FlameLaunchers/FlameLauncher-Android/releases/latest/download/FlameLauncher.apk">Android — download the APK</a>
-      <a class="btn primary" href="https://github.com/FlameLaunchers/FlameLauncher-iOS/releases/latest/download/FlameLauncher.ipa">iOS — download the IPA</a>
+<section class="sec" id="get"><div class="wrap">
+  <h2>Get it now</h2>
+  <p class="lead">Sign in with the Microsoft account that owns Minecraft: Java Edition. The game itself is downloaded from Mojang.</p>
+  <div class="get">
+    <div class="panel">
+      <h3>Android</h3>
+      <dl><dt>Needs</dt><dd>Android 8.0+, arm64</dd><dt>Plays</dt><dd>up to 26.3</dd></dl>
+      <p>Open the APK and allow installs from unknown sources. <a href="https://github.com/FlameLaunchers/FlameLauncher-Android#2-running-it">Setup guide</a></p>
+      <a class="stone grass go" href="https://github.com/FlameLaunchers/FlameLauncher-Android/releases/latest/download/FlameLauncher.apk">Download the APK</a>
     </div>
-    <div class="cta rv" style="margin-top:12px">
-      <a class="btn ghost" href="https://github.com/FlameLaunchers/FlameLauncher-Android">Android repo</a>
-      <a class="btn ghost" href="https://github.com/FlameLaunchers/FlameLauncher-iOS">iOS repo</a>
-      <a class="btn ghost" href="https://github.com/FlameLaunchers/FlameLauncher-Natives">Natives</a>
+    <div class="panel">
+      <h3>iOS</h3>
+      <dl><dt>Needs</dt><dd>iOS 17.0+, arm64</dd><dt>Plays</dt><dd>up to 26.4.1</dd></dl>
+      <p>Sideload the IPA, then turn on JIT. Java can't run without it. <a href="https://github.com/FlameLaunchers/FlameLauncher-iOS#2-running-it">Setup guide</a></p>
+      <a class="stone grass go" href="https://github.com/FlameLaunchers/FlameLauncher-iOS/releases/latest/download/FlameLauncher.ipa">Download the IPA</a>
     </div>
   </div>
-</section>
+</div></section>
+</main>
 
 <footer><div class="wrap">
-  <div>AGPL-3.0 · Terracotta AGPL-3.0 · PojavLauncher and Amethyst-iOS GPL-3.0 · MobileGlues LGPL-2.1 · SDL zlib · LWJGL BSD-3-Clause · shaderc Apache-2.0 · libadrenotools BSD-2-Clause</div>
+  <nav><a href="https://github.com/FlameLaunchers/FlameLauncher-Android">Android source</a><a href="https://github.com/FlameLaunchers/FlameLauncher-iOS">iOS source</a><a href="https://github.com/FlameLaunchers/FlameLauncher-SDL3">SDL3 natives</a><a href="mods.html">Mods</a></nav>
+  <div>AGPL-3.0 · Terracotta AGPL-3.0 · PojavLauncher and Amethyst-iOS GPL-3.0 · MobileGlues LGPL-2.1 · SDL zlib · LWJGL BSD-3-Clause · shaderc Apache-2.0 · libadrenotools BSD-2-Clause · Galmuri font OFL-1.1</div>
   <div>Minecraft is a trademark of Mojang AB. This project is not affiliated with Mojang AB or Microsoft.</div>
-  <div><a href="https://github.com/FlameLaunchers/FlameLauncher-Android">Android</a> · <a href="https://github.com/FlameLaunchers/FlameLauncher-iOS">iOS</a> · <a href="https://github.com/FlameLaunchers/FlameLauncher-Natives">Natives</a> · <a href="mods.html">Mods</a></div>
 </div></footer>
 
 <script src="app.js"></script>
-<script>
-/* mod icon marquee — built from the same list as mods.html */
-const MQ = [
-  ['sodium','Sodium','webp'],['iris','Iris Shaders','webp'],['lithium','Lithium','webp'],
-  ['fabric-api','Fabric API','png'],['ferrite-core','FerriteCore','webp'],['modernfix','ModernFix','webp'],
-  ['krypton','Krypton','webp'],['entityculling','Entity Culling','webp'],['immediatelyfast','ImmediatelyFast','webp'],
-  ['sodium-extra','Sodium Extra','webp'],['modmenu','Mod Menu','png'],['indium','Indium','webp'],
-  ['jei','JEI','webp'],['rei','REI','webp'],['emi','EMI','webp'],['appleskin','AppleSkin','png'],
-  ['xaeros-minimap',"Xaero's Minimap",'webp'],['journeymap','JourneyMap','webp'],
-  ['simple-voice-chat','Simple Voice Chat','png'],['continuity','Continuity','png'],
-  ['no-chat-reports','No Chat Reports','png'],['cull-less-leaves','Cull Less Leaves','png'],
-  ['complementary-reimagined','Complementary Reimagined','webp'],['bsl-shaders','BSL Shaders','webp'],
-  ['solas-shader','Solas Shader','webp'],['distanthorizons','Distant Horizons','webp']
-];
-const chip = ([s, n, e]) =>
-  `<a class="chip" href="mods.html#${s}"><img src="img/mods/${s}.${e}" alt="" loading="lazy" width="34" height="34">${n}</a>`;
-const half = Math.ceil(MQ.length / 2);
-mq1.innerHTML = [...MQ.slice(0, half), ...MQ.slice(0, half)].map(chip).join('');
-mq2.innerHTML = [...MQ.slice(half), ...MQ.slice(half)].map(chip).join('');
-</script>
 </body>
 </html>

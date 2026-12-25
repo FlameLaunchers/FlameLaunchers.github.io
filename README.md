@@ -6,8 +6,11 @@ The landing page for the Android and iOS launchers. Plain static HTML, no build 
 index.html   overview
 mods.html    mods that work
 style.css    shared styles
-app.js       scroll effects and the mods filter
+app.js       the mods filter and the mod names on the home page
+fonts/       Galmuri, cut down to the characters used here (SIL OFL 1.1)
+img/ui/      the launcher's own pixel icons
 img/mods/    mod icons
+img/avatar.png   the GitHub organisation picture
 ```
 
 Published at https://flamelaunchers.github.io/ through GitHub Pages from `main`.
@@ -16,7 +19,12 @@ Published at https://flamelaunchers.github.io/ through GitHub Pages from `main`.
 
 - [FlameLauncher-Android](https://github.com/FlameLaunchers/FlameLauncher-Android)
 - [FlameLauncher-iOS](https://github.com/FlameLaunchers/FlameLauncher-iOS)
-- [FlameLauncher-Natives](https://github.com/FlameLaunchers/FlameLauncher-Natives)
+- [FlameLauncher-SDL3](https://github.com/FlameLaunchers/FlameLauncher-SDL3)
+
+## Design
+
+It mirrors the launcher's pixel UI. The flame, dirt, stone and icons are all drawn for this
+project — never add textures or fonts from Minecraft.
 
 ## License
 
